@@ -1,3 +1,6 @@
+// Date shown as "Last updated" in the footer: change it whenever you update the site
+const LAST_UPDATED = 'December 6, 2026';
+
 // Content data - embedded to avoid CORS issues with localhost
 let contentData = {
     "personal": {
@@ -18,6 +21,39 @@ let contentData = {
         }
     },
     "news": [
+        {
+            "date": "2026-11",
+            "title": "Preprint: Noisy Quantum Circuit Simulation",
+            "description": "New preprint 'General Noise Channels and Mid-Circuit Measurements for Pre-Trajectory Sampling with Batched Execution', from my internship at NVIDIA Research",
+            "type": "publication",
+            "links": [
+                { "text": "arXiv", "url": "https://arxiv.org/abs/2611.23923" }
+            ]
+        },
+        {
+            "date": "2026-10",
+            "title": "NeurIPS Workshop: Auditing Scientific Surrogates",
+            "description": "Paper 'Accurate Surrogates Can Hide Exact Response Aliasing: A Post-Training Audit for Calibration' accepted at the NeurIPS 2026 Sim2Science workshop",
+            "type": "publication",
+            "links": [
+                { "text": "OpenReview", "url": "https://openreview.net/forum?id=EVnQ1AOlj9" }
+            ]
+        },
+        {
+            "date": "2026-06",
+            "title": "PRX Quantum: Programmable Quantum Matter",
+            "description": "Our paper on heralding large cluster states in driven inhomogeneous spin ensembles was published in PRX Quantum",
+            "type": "publication",
+            "links": [
+                { "text": "PRX Quantum", "url": "https://journals.aps.org/prxquantum/abstract/10.1103/kb8s-sffj" }
+            ]
+        },
+        {
+            "date": "2026-05",
+            "title": "NVIDIA Research: PhD Internship",
+            "description": "Started a PhD internship at NVIDIA Research in Santa Clara, working on GPU-accelerated simulation and scientific machine learning",
+            "type": "career"
+        },
         {
             "date": "2025-11",
             "title": "Preprint: Photonic Crystal Bolometer",
@@ -61,7 +97,9 @@ let contentData = {
             "description": "Developing AI-driven approaches for modeling and interpreting semiconductor fabrication processes of photonic devices, with emphasis on physics-informed ML and inverse design.",
             "date": "Ongoing",
             "institution": "MIT",
-            "links": []
+            "links": [
+                { "text": "NeurIPS Workshop", "url": "https://openreview.net/forum?id=EVnQ1AOlj9" }
+            ]
         },
         {
             "title": "Physics-Constrained Surrogate Modeling",
@@ -82,11 +120,21 @@ let contentData = {
     ],
     "quantumResearch": [
         {
+            "title": "Noisy Quantum Circuit Simulation",
+            "description": "Internship in Santa Clara developing GPU-accelerated methods, built on CUDA-Q, for exact high-throughput simulation of noisy quantum circuits, used to generate large datasets for quantum error correction.",
+            "date": "2026",
+            "institution": "NVIDIA Research",
+            "links": [
+                { "text": "Preprint", "url": "https://arxiv.org/abs/2611.23923" }
+            ]
+        },
+        {
             "title": "Programmable Quantum Matter",
-            "description": "Research on heralding large cluster states in driven inhomogeneous solid-state spin ensembles, contributing to scalable quantum computing architectures.",
+            "description": "Research on heralding large cluster states in driven inhomogeneous solid-state spin ensembles, contributing to scalable quantum computing architectures, published in PRX Quantum.",
             "date": "2025",
             "institution": "MIT",
             "links": [
+                { "text": "Paper", "url": "https://journals.aps.org/prxquantum/abstract/10.1103/kb8s-sffj" },
                 { "text": "Preprint", "url": "https://arxiv.org/abs/2509.02992" }
             ]
         },
@@ -97,7 +145,7 @@ let contentData = {
             "institution": "University of Cambridge",
             "links": [
                 { "text": "Paper", "url": "https://www.nature.com/articles/s41563-024-01887-z" },
-                { "text": "Preprint", "url": "https://arxiv.org/abs/2403.12345" },
+                { "text": "Preprint", "url": "https://arxiv.org/abs/2306.13025" },
                 { "text": "Lab website", "url": "https://www.quantum.cam.ac.uk/mete-atature" }
             ]
         },
@@ -126,7 +174,7 @@ let contentData = {
         {
             "title": "Microresonator Nonlinear Dynamics",
             "description": "Studied nonlinear dynamics in optical microresonators, modeling soliton microcombs with the Lugiato–Lefever equation and advanced numerical solvers.",
-            "date": "2022",
+            "date": "2021",
             "institution": "NTT Research",
             "links": [
                 { "text": "Lab website", "url": "https://ntt-research.com/phi-lab/" }
@@ -134,6 +182,40 @@ let contentData = {
         }
     ],
     "publications": [
+        {
+            "title": "General Noise Channels and Mid-Circuit Measurements for Pre-Trajectory Sampling with Batched Execution",
+            "authors": "<strong>L. Follet</strong>, P. Pari, I. Schoch, T. Nguyen, J. G. Lietz, D. Lowell, B. Khailany, K. M. Svore, D. R. Englund, T. L. Patti",
+            "venue": "arXiv preprint, 2026",
+            "year": 2026,
+            "type": "preprint",
+            "firstAuthor": true,
+            "links": [
+                { "text": "arXiv", "url": "https://arxiv.org/abs/2611.23923" }
+            ]
+        },
+        {
+            "title": "Accurate Surrogates Can Hide Exact Response Aliasing: A Post-Training Audit for Calibration",
+            "authors": "<strong>L. Follet</strong>, T. L. Patti, D. R. Englund",
+            "venue": "NeurIPS 2026, Sim2Science Workshop",
+            "year": 2026,
+            "type": "workshop",
+            "firstAuthor": true,
+            "links": [
+                { "text": "OpenReview", "url": "https://openreview.net/forum?id=EVnQ1AOlj9" }
+            ]
+        },
+        {
+            "title": "Programmable Quantum Matter: Heralding Large Cluster States in Driven Inhomogeneous Spin Ensembles",
+            "authors": "P. Anand*, <strong>L. Follet*</strong>, O. Hooybergs*, D. R. Englund (*Equal contribution)",
+            "venue": "PRX Quantum, 2026",
+            "year": 2026,
+            "type": "journal",
+            "firstAuthor": true,
+            "links": [
+                { "text": "PRX Quantum", "url": "https://journals.aps.org/prxquantum/abstract/10.1103/kb8s-sffj" },
+                { "text": "arXiv", "url": "https://arxiv.org/abs/2509.02992" }
+            ]
+        },
         {
             "title": "All-Optical Photonic Crystal Bolometer with Ultra-Low Heat Capacity for Scalable Thermal Imaging",
             "authors": "<strong>L. Follet</strong>, J. Goldstein, C. L. Panuski, I. Christen, S. Trajtenberg-Mills, D. R. Englund",
@@ -146,17 +228,6 @@ let contentData = {
             ]
         },
         {
-            "title": "Programmable Quantum Matter: Heralding Large Cluster States in Driven Inhomogeneous Spin Ensembles",
-            "authors": "P. Anand*, <strong>L. Follet*</strong>, O. Hooybergs*, D. R. Englund (*Equal contribution)",
-            "venue": "arXiv preprint, 2025",
-            "year": 2025,
-            "type": "preprint",
-            "firstAuthor": true,
-            "links": [
-                { "text": "arXiv", "url": "https://arxiv.org/abs/2509.02992" }
-            ]
-        },
-        {
             "title": "A quantum coherent spin in hexagonal boron nitride at ambient conditions",
             "authors": "H. Stern, C. Gilardoni, Q. Gu, S. Eizagirre Barker, O. Powell, X. Deng, <strong>L. Follet</strong>, C. Li, A. Ramsay, H. Tan, I. Aharonovich, M. Atatüre",
             "venue": "Nature Materials, 2024",
@@ -166,6 +237,26 @@ let contentData = {
             "links": [
                 { "text": "Nature Materials", "url": "https://www.nature.com/articles/s41563-024-01887-z" }
             ]
+        },
+        {
+            "title": "Thermal Infrared Detection with an Optically-Probed Photonic Crystal Bolometer",
+            "authors": "<strong>L. Follet</strong>, J. Goldstein, C. L. Panuski, I. Christen, D. R. Englund",
+            "venue": "Conference on Lasers and Electro-Optics (CLEO), 2025",
+            "year": 2025,
+            "type": "conference",
+            "firstAuthor": true,
+            "links": [
+                { "text": "CLEO 2025", "url": "https://opg.optica.org/abstract.cfm?uri=CLEO_AT-2025-AA121_8" }
+            ]
+        },
+        {
+            "title": "Spin and optical properties of two-dimensional single color centers in hexagonal boron nitride",
+            "authors": "O. Powell, H. Stern, C. Gilardoni, Q. Gu, S. Eizagirre Barker, X. Deng, <strong>L. Follet</strong>, C. Li, A. Ramsay, H. Tan, I. Aharonovich, M. Atatüre",
+            "venue": "Bulletin of the American Physical Society, 2024",
+            "year": 2024,
+            "type": "conference",
+            "firstAuthor": false,
+            "links": []
         }
     ],
     "interests": [
@@ -334,20 +425,25 @@ function loadPhotonicsResearch() {
     `).join('');
 }
 
-// Load selected publications
+// Load selected publications: papers first, then conference presentations
 function loadSelectedPublications() {
     if (!publicationsContainer) return;
-    
-    publicationsContainer.innerHTML = contentData.publications.map(pub => `
+
+    const renderPublication = pub => `
         <div class="publication-item">
             <div class="publication-title">${pub.title}</div>
             <div class="publication-authors">${pub.authors}</div>
             <div class="publication-venue">${pub.venue}</div>
-            <div class="publication-links">
+            ${pub.links.length ? `<div class="publication-links">
                 ${pub.links.map(link => `<a href="${link.url}">${link.text}</a>`).join('')}
-            </div>
+            </div>` : ''}
         </div>
-    `).join('');
+    `;
+    const papers = contentData.publications.filter(pub => pub.type !== 'conference');
+    const conferences = contentData.publications.filter(pub => pub.type === 'conference');
+
+    publicationsContainer.innerHTML = papers.map(renderPublication).join('') +
+        (conferences.length ? '<h3 class="publications-subheading">Conference Presentations</h3>' + conferences.map(renderPublication).join('') : '');
 }
 
 // Load interests
@@ -363,17 +459,10 @@ function loadInterests() {
     `).join('');
 }
 
-// Update last updated date
+// Show the "Last updated" date (set LAST_UPDATED at the top of this file)
 function updateLastUpdated() {
     if (!lastUpdatedElement) return;
-    
-    const now = new Date();
-    const options = { 
-        year: 'numeric', 
-        month: 'long', 
-        day: 'numeric' 
-    };
-    lastUpdatedElement.textContent = now.toLocaleDateString('en-US', options);
+    lastUpdatedElement.textContent = LAST_UPDATED;
 }
 
 // Setup smooth scrolling for navigation links
