@@ -1,5 +1,5 @@
 // Date shown as "Last updated" in the footer: change it whenever you update the site
-const LAST_UPDATED = 'December 6, 2026';
+const LAST_UPDATED = 'December 7, 2026';
 
 // Content data - embedded to avoid CORS issues with localhost
 let contentData = {
